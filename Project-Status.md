@@ -14,6 +14,7 @@
 ## 📋 **Tareas que Requieren Input de Danilo**
 
 ### 🔥 **Urgente**
+
 1. **Definir contenido principal del sitio**
    - ¿Qué secciones necesitas?
    - ¿Tienes contenido ya preparado?
@@ -23,6 +24,7 @@
    - ¿Preferencias de colores/estilo?
 
 ### 📅 **Esta Semana**
+
 3. **Funcionalidades del sitio**
    - ¿Formulario de contacto?
    - ¿Galería de proyectos?
@@ -31,12 +33,14 @@
 ## 🖥️ **Información Técnica**
 
 ### **Servidor Principal**
+
 - **IP:** 194.163.143.239
 - **Ubicación:** Europa (Hub Europe)
 - **SO:** Ubuntu 24.04
 - **Estado:** Esperando credenciales de acceso
 
 ### **Dominio**
+
 - **URL:** dagklassical.com
 - **Estado:** Pendiente configuración DNS
 - **SSL:** Por configurar con Let's Encrypt
@@ -48,4 +52,5 @@
 *[Espacio para que Danilo agregue comentarios, preguntas o feedback]*
 
 ### 📅 **[Fecha]**
+
 *[Agregar comentarios aquí]*
